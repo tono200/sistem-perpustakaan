@@ -1,0 +1,254 @@
+﻿Diagnose log at 2026-08-23T10:26:35Z
+
+AppPath: D:\laragon\bin\git\mingw64\bin\git-credential-manager.exe
+InstallDir: D:\laragon\bin\git\mingw64\bin\
+Version: 2.6.0+3c28096588f549cb46f36b552390514356830abe
+
+------------
+Diagnostic: Environment
+Skipped: False
+Success: True
+Exception: None
+Log:
+OSType: Windows
+OSVersion: 10.0 (build 26200)
+Reading environment variables... OK
+ Variables:
+git_executable=D:\laragon\bin\cmder\vendor\git-for-windows\cmd\git.exe
+EFC_11172_2775293581=1
+lib_path=call "D:\laragon\bin\cmder\vendor\lib\lib_path.cmd"
+ConEmuPID=6048
+PUBLIC=C:\Users\Public
+ConEmuArgs=/Icon "D:\laragon\bin\cmder\icons\cmder.ico" /Title Cmder
+ALLUSERSPROFILE=C:\ProgramData
+print_debug=if 0 gtr 0 call "D:\laragon\bin\cmder\vendor\lib\lib_console.cmd" debug_output
+position=append
+LOCALAPPDATA=C:\Users\User\AppData\Local
+CMDER_SHELL=cmd
+GIT_EXEC_PATH=D:/laragon/bin/git/mingw64/libexec/git-core
+ConEmuTask={cmd::Cmder}
+EFC_11172_4126798990=1
+EFC_11172_1262719628=1
+ConEmuHWND=0x002905CA
+GIT_INSTALL_ROOT=D:\laragon\bin\cmder\..\git
+OneDrive=C:\Users\User\OneDrive - Sekolah Kristen Immanuel
+lib_profile=call "D:\laragon\bin\cmder\vendor\lib\lib_profile.cmd"
+print_verbose=if 0 gtr 0 call "D:\laragon\bin\cmder\vendor\lib\lib_console.cmd" verbose_output
+VBOX_MSI_INSTALL_PATH=C:\Program Files\Oracle\VirtualBox\
+PROCESSOR_REVISION=ba02
+ProgramW6432=C:\Program Files
+ConEmuServerPID=9672
+cexec="D:\laragon\bin\cmder\vendor\bin\cexec.cmd"
+ZES_ENABLE_SYSMAN=1
+ConEmuCfgDir=D:\laragon\bin\cmder\vendor\conemu-maximus5
+feNot=false
+ConEmuAnsiLog=
+CMDER_ROOT=D:\laragon\bin\cmder
+TEMP=C:\Users\User\AppData\Local\Temp
+SystemDrive=C:
+MSYSTEM=MINGW64
+OS=Windows_NT
+PROCESSOR_ARCHITECTURE=x86
+found=1
+ANSICON=211x1000 (211x47)
+CMDER_INIT_END=16:01:38,29
+lib_base=call "D:\laragon\bin\cmder\vendor\lib\lib_base.cmd"
+lib_console=call "D:\laragon\bin\cmder\vendor\lib\lib_console.cmd"
+PATHEXT=.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC
+add_to_path=D:\laragon\bin\cmder
+clink_architecture=x64
+time_init=0
+fast_init=0
+CommonProgramW6432=C:\Program Files\Common Files
+ProgramFiles(x86)=C:\Program Files (x86)
+USR_DIR=D:\laragon\usr
+USERNAME=User
+ConEmuDir=D:\laragon\bin\cmder\vendor\conemu-maximus5
+feFlagName= 
+ProgramData=C:\ProgramData
+debug_output=0
+ConEmuPalette=Monokai
+CommonProgramFiles=C:\Program Files (x86)\Common Files
+verbose_output=0
+EFC_11172_3789132940=1
+TERM=cygwin
+print_error=call "D:\laragon\bin\cmder\vendor\lib\lib_console.cmd" show_error
+EFC_11172_1592913036=1
+SESSIONNAME=Console
+PROMPT=CLINK $P$G
+ANSICON_DEF=7
+ProgramFiles=C:\Program Files (x86)
+COLUMNS=211
+ConEmuDrive=D:
+PSModulePath=C:\Program Files\WindowsPowerShell\Modules;C:\WINDOWS\system32\WindowsPowerShell\v1.0\Modules
+OneDriveCommercial=C:\Users\User\OneDrive - Sekolah Kristen Immanuel
+currenArgu=/setpath
+PT8HOME=C:\Program Files\Cisco Packet Tracer 8.2.2
+CMDER_CLINK=1
+LOGONSERVER=\\TONNY
+ConEmuConfig=
+max_depth=1
+COMPUTERNAME=TONNY
+add_path=D:\laragon\bin\cmder
+CommonProgramFiles(x86)=C:\Program Files (x86)\Common Files
+USER_DIR=D:\laragon\usr
+FPS_BROWSER_USER_PROFILE_STRING=Default
+SystemRoot=C:\WINDOWS
+ConEmuBuild=210912
+ComSpec=C:\WINDOWS\system32\cmd.exe
+lib_git=call "D:\laragon\bin\cmder\vendor\lib\lib_git.cmd"
+PROCESSOR_ARCHITEW6432=AMD64
+PROCESSOR_LEVEL=6
+ConEmuBaseDir=D:\laragon\bin\cmder\vendor\conemu-maximus5\ConEmu
+HOMEDRIVE=C:
+ConEmuArgs2=
+Path=D:/laragon/bin/git/mingw64/libexec/git-core;D:\laragon\bin\git\mingw64\bin;D:\laragon\bin\git\usr\bin;C:\Users\User\bin;C:\Users\User\AppData\Local\Yarn\config\global\node_modules\.bin;C:\Users\User\AppData\Roaming\npm;C:\Users\User\AppData\Roaming\Composer\vendor\bin;;D:\laragon\bin\laragon\utils;D:\laragon\bin\mysql\mysql-8.4.3-winx64\bin;D:\laragon\bin\php\php-8.5.5-nts-Win32-vs17-x64;D:\laragon\bin\composer;D:\laragon\bin\apache\httpd-2.4.66-260223-Win64-VS18\bin;D:\laragon\bin\redis\redis-x64-5.0.14.1;D:\laragon\bin\nodejs\node-v22;D:\laragon\bin\python\python-3.13;D:\laragon\bin\python\python-3.13\Scripts;D:\laragon\bin\nginx\nginx-1.28.2;D:\laragon\bin\notepad++;D:\laragon\bin\ngrok;D:\laragon\bin\git\bin;D:\laragon\bin\git\cmd;D:\laragon\bin\git\usr\bin;D:\laragon\bin\git\mingw64\bin;D:\laragon\bin;D:\laragon\usr\bin;D:\laragon\bin\cmder\vendor\bin;D:\laragon\bin\cmder\vendor\conemu-maximus5\ConEmu\Scripts;D:\laragon\bin\cmder\vendor\conemu-maximus5;D:\laragon\bin\cmder\vendor\conemu-maximus5\ConEmu;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA NvDLISR;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files\dotnet\;C:\Users\User\AppData\Local\Microsoft\WindowsApps;C:\Users\User\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\User\.dotnet\tools;C:\Users\User\AppData\Local\Python\bin;D:\laragon\bin\cmder;
+nix_tools=1
+OPENSSL_CONF=D:\laragon\bin\apache\httpd-2.4.66-260223-Win64-VS18\conf\openssl.cnf
+USERPROFILE=C:\Users\User
+LC_CTYPE=C.UTF-8
+PROCESSOR_IDENTIFIER=Intel64 Family 6 Model 186 Stepping 2, GenuineIntel
+ConEmuWorkDrive=D:
+CMDER_CONFIGURED=1
+windir=C:\WINDOWS
+FPS_BROWSER_APP_PROFILE_STRING=Internet Explorer
+TMP=C:\Users\User\AppData\Local\Temp
+CMDER_INIT_START=16:01:36,15
+ccall=call "D:\laragon\bin\cmder\vendor\bin\cexec.cmd"
+APPDATA=C:\Users\User\AppData\Roaming
+ConEmuANSI=ON
+DOCUMENT_ROOT=D:/laragon/www
+ConEmuBaseDirShort=D:\laragon\bin\cmder\vendor\conemu-maximus5\ConEmu
+USERDOMAIN=TONNY
+NUMBER_OF_PROCESSORS=20
+TMPDIR=C:\Users\User\AppData\Local\Temp
+CMDER_USER_FLAGS= 
+ConEmuWorkDir=D:\laragon\www
+find_query=D:\\laragon\\bin\\cmder
+USERDOMAIN_ROAMINGPROFILE=TONNY
+PLINK_PROTOCOL=ssh
+GIT_TRACE2_PARENT_SID=a9e9d4c1-5cbe-4a09-a0ae-cc7a768ff1b9
+depth=1
+LARAGON_ROOT=D:\laragon\
+HOMEPATH=\Users\User
+user_aliases=D:\laragon\bin\cmder\config\user_aliases.cmd
+CMDER_ALIASES=1
+LINES=47
+HOME=C:\Users\User
+DriverData=C:\Windows\System32\Drivers\DriverData
+OLD_PATH=D:\laragon\bin\cmder\vendor\bin;D:\laragon\bin\cmder\vendor\conemu-maximus5\ConEmu\Scripts;D:\laragon\bin\cmder\vendor\conemu-maximus5;D:\laragon\bin\cmder\vendor\conemu-maximus5\ConEmu;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA NvDLISR;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files\dotnet\;C:\Users\User\AppData\Local\Microsoft\WindowsApps;C:\Users\User\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\User\.dotnet\tools;C:\Users\User\AppData\Local\Python\bin
+ConEmuBackHWND=0x000602BE
+ConEmuDrawHWND=0x0003022C
+EFC_11172_2283032206=1
+architecture_bits=64
+ConEmuHooks=Enabled
+aliases=D:\laragon\bin\cmder\config\user_aliases.cmd
+
+
+------------
+Diagnostic: File system
+Skipped: False
+Success: True
+Exception: None
+Log:
+Temporary directory is 'C:\Users\User\AppData\Local\Temp\'...
+Checking basic file I/O...
+Writing to temporary file 'C:\Users\User\AppData\Local\Temp\91c14cc8a33336d238fc5304'... OK
+Reading from temporary file 'C:\Users\User\AppData\Local\Temp\91c14cc8a33336d238fc5304'... OK
+Deleting temporary file 'C:\Users\User\AppData\Local\Temp\91c14cc8a33336d238fc5304'... OK
+Testing IFileSystem instance...
+UserHomePath: C:\Users\User
+UserDataDirectoryPath: C:\Users\User\.gcm
+GetCurrentDirectory(): D:\laragon\www\sistem-perpustakaan
+
+------------
+Diagnostic: Networking
+Skipped: False
+Success: True
+Exception: None
+Log:
+Checking networking and HTTP stack...
+Creating HTTP client... OK
+IsNetworkAvailable: True
+Sending HEAD request to http://example.com...Sending HEAD request to https://example.com... OK
+ OK
+Acquiring free TCP port... OK
+Testing local HTTP loopback connections...
+Creating new HTTP listener for http://localhost:63638/... OK
+Waiting for loopback connection... OK
+Writing response... OK
+Waiting for response data... OK
+Loopback connection data OK
+
+------------
+Diagnostic: Git
+Skipped: False
+Success: True
+Exception: None
+Log:
+Getting Git version... OK
+Git version is '2.47.1.windows.1'
+Locating current repository...Git repository at 'D:/laragon/www/sistem-perpustakaan/.git'
+ OK
+Listing all Git configuration... OK
+Git configuration:
+file:D:/laragon/bin/git/etc/gitconfig	core.symlinks=false
+file:D:/laragon/bin/git/etc/gitconfig	core.autocrlf=true
+file:D:/laragon/bin/git/etc/gitconfig	core.fscache=true
+file:D:/laragon/bin/git/etc/gitconfig	color.interactive=true
+file:D:/laragon/bin/git/etc/gitconfig	color.ui=auto
+file:D:/laragon/bin/git/etc/gitconfig	help.format=html
+file:D:/laragon/bin/git/etc/gitconfig	diff.astextplain.textconv=astextplain
+file:D:/laragon/bin/git/etc/gitconfig	rebase.autosquash=true
+file:D:/laragon/bin/git/etc/gitconfig	filter.lfs.clean=git-lfs clean -- %f
+file:D:/laragon/bin/git/etc/gitconfig	filter.lfs.smudge=git-lfs smudge -- %f
+file:D:/laragon/bin/git/etc/gitconfig	filter.lfs.process=git-lfs filter-process
+file:D:/laragon/bin/git/etc/gitconfig	filter.lfs.required=true
+file:D:/laragon/bin/git/etc/gitconfig	credential.helper=!"D:/laragon/bin/git/mingw64/bin/git-credential-manager.exe"
+file:C:/Users/User/.gitconfig	user.name=tono200
+file:C:/Users/User/.gitconfig	user.email=tooongnteng@gmail.com
+file:.git/config	core.repositoryformatversion=0
+file:.git/config	core.filemode=false
+file:.git/config	core.bare=false
+file:.git/config	core.logallrefupdates=true
+file:.git/config	core.symlinks=false
+file:.git/config	core.ignorecase=true
+file:.git/config	remote.origin.url=https://github.com/tono200/sistem-perpustakaan.git
+file:.git/config	remote.origin.fetch=+refs/heads/*:refs/remotes/origin/*
+
+
+------------
+Diagnostic: Credential storage
+Skipped: False
+Success: True
+Exception: None
+Log:
+ICredentialStore instance is of type: CredentialStore
+Writing test credential... OK
+Reading test credential... OK
+Deleting test credential... OK
+
+------------
+Diagnostic: Microsoft authentication (AAD/MSA)
+Skipped: False
+Success: True
+Exception: None
+Log:
+Broker is not enabled.
+Flow type is: Auto
+Gathering MSAL token cache data... OK
+CacheDirectory: C:\Users\User\AppData\Local\.IdentityService
+CacheFileName: msal.cache
+CacheFilePath: C:\Users\User\AppData\Local\.IdentityService\msal.cache
+Creating cache helper... OK
+Verifying MSAL token cache persistence... OK
+
+------------
+Diagnostic: GitHub API
+Skipped: False
+Success: True
+Exception: None
+Log:
+Using 'https://github.com/' as API target.
+Querying '/meta' endpoint... OK
+
